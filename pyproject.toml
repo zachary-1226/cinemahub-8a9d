@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "cinemahub-8a9d"
+version = "1.0.0"
+description = "A sleek cinema and movie portfolio showcase built with Django."
+authors = ["Zachary"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+django = "^4.2.7"
+pillow = "^10.0.0"
+
+[tool.poetry.scripts]
+start = "python run_cinema.py runserver"

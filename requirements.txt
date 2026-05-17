@@ -1,0 +1,6 @@
+# cinemahub-8a9d
+# Author: Zachary
+# Version: 1.0.0
+
+django>=4.2.7
+pillow>=10.0.0
